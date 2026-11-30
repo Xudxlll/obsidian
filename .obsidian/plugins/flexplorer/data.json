@@ -33311,13 +33311,13 @@
     "AMA572 Fixed-Income and Credit Risk/课堂字幕": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "2026-11-19（带时间戳原文）.md",
         "2026-11-12（带时间戳原文）.md",
         "2026-10-29（带时间戳原文）.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690931699,
       "mtime": 1795690931700
     },
@@ -33342,12 +33342,12 @@
     "AMA572 Fixed-Income and Credit Risk/课堂字幕/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "2026-11-19_等价测度例子_课堂字幕.srt",
         "2026-11-12_GBM长期行为_课堂字幕.srt",
         "2026-10-29_Ito公式_课堂字幕.srt"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690932342,
       "mtime": 1795690932342
     },
@@ -33372,13 +33372,13 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 8": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "01 - Lecture 8（英文原文与折叠译文）.md",
         "附件",
         "02 - 课堂手写与推导（按课件位置）.md",
         "00 - Lecture 8 资料索引.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690932473,
       "mtime": 1795690932473
     },
@@ -33397,11 +33397,11 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 8/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "课堂截图",
         "01_Lecture8_原课件_SDE高斯过程与Girsanov定理.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690932541,
       "mtime": 1795690932541
     },
@@ -33414,6 +33414,7 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 8/附件/课堂截图": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "227_正态平移_换元边界补充.png",
         "226_正态平移_分布函数换元.png",
@@ -33447,7 +33448,6 @@
         "191_GBM_二次微分展开.png",
         "190_GBM_对数函数偏导.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690932611,
       "mtime": 1795690932611
     },
@@ -33640,12 +33640,12 @@
     "AMA572 Fixed-Income and Credit Risk/期末复习": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "01 - 往年期末题课堂批注（按题型）.md",
         "00 - 期末复习 资料索引.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690933211,
       "mtime": 1795690933211
     },
@@ -33664,16 +33664,17 @@
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "课堂截图"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690933364,
       "mtime": 1795690933364
     },
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件/课堂截图": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "248_Q1_评级迁移下次复习提示.png",
         "247_Q6_CIR下次复习提示.png",
@@ -33696,7 +33697,6 @@
         "221_Q6_CIR方差微分方程.png",
         "222_Q6_CIR均值框选.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690933452,
       "mtime": 1795690933452
     },
@@ -33823,12 +33823,12 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 9": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "01 - Hull–White模型（课堂原图与作业关联）.md",
         "00 - Lecture 9 资料索引.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690938429,
       "mtime": 1795690938429
     },
@@ -33847,16 +33847,17 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 9/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "课堂截图"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690938887,
       "mtime": 1795690938887
     },
     "AMA572 Fixed-Income and Credit Risk/Lecture 9/附件/课堂截图": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "231_Hull-White_积分初始项.png",
         "230_Hull-White_漂移项抵消.png",
@@ -33864,7 +33865,6 @@
         "229_Hull-White_乘积法则.png",
         "228_Hull-White_积分因子定义.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690938927,
       "mtime": 1795690938927
     },
@@ -33907,12 +33907,12 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 2/附件/参考教材": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Øksendal_第4章习题解答_4.1_4.2_4.5_4.11_4.15.pdf",
         "Øksendal_第4章_Ito公式与鞅表示定理.pdf",
         "Øksendal_Stochastic_Differential_Equations_第6版.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690939042,
       "mtime": 1795690939042
     },
@@ -33937,6 +33937,7 @@
     "AMA572 Fixed-Income and Credit Risk/Lecture 2/附件/课堂截图_教材第4章": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "189_习题4.15_复合函数与时间偏导.png",
         "188_习题4.11c_乘积偏导与鞅.png",
@@ -33961,7 +33962,6 @@
         "157_平方函数从微分到积分.png",
         "156_平方函数的偏导与Ito代入.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690939410,
       "mtime": 1795690939410
     },
@@ -34100,12 +34100,12 @@
     "AMA572 Fixed-Income and Credit Risk/Assignment 3": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "byNameAsc",
       "customOrder": [
         "01 - Assignment 3（英文原文与折叠译文）.md",
         "附件",
         "00 - Assignment 3 资料索引.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690939744,
       "mtime": 1795690939744
     },
@@ -34118,10 +34118,10 @@
     "AMA572 Fixed-Income and Credit Risk/Assignment 3/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Assignment3_作业题目_共2题_截止2026-11-28.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690939828,
       "mtime": 1795690939828
     },
@@ -34134,12 +34134,12 @@
     "AMA572 Fixed-Income and Credit Risk/其他课程资料_待确认": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "01 - 秘书问题截图（课程待确认）.md",
         "00 - 其他课程资料_待确认 资料索引.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690939936,
       "mtime": 1795690939936
     },
@@ -34158,22 +34158,22 @@
     "AMA572 Fixed-Income and Credit Risk/其他课程资料_待确认/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "课堂截图"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690940496,
       "mtime": 1795690940496
     },
     "AMA572 Fixed-Income and Credit Risk/其他课程资料_待确认/附件/课堂截图": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "182_秘书问题_选择最佳候选人的条件.png",
         "184_秘书问题_最优阈值及3000人示例.png",
         "183_秘书问题_成功概率与一阶条件.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690940534,
       "mtime": 1795690940534
     },
@@ -34258,11 +34258,11 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Test": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "01 - 测验教师手写解答.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690940804,
       "mtime": 1795690940804
     },
@@ -34275,6 +34275,7 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Test/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "test-teacher-p04.png",
         "test-teacher-p03.png",
@@ -34282,7 +34283,6 @@
         "test-teacher-p01.png",
         "AMA515A Test Solution 26 27 S1.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690940922,
       "mtime": 1795690940922
     },
@@ -34319,13 +34319,13 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Chapter 6": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "02 - Chapter 6 Week 10 字幕重点.md",
         "01 - Chapter 6 讲义、Exercise 6 与答案（带批注原页）.md",
         "00 - Chapter 6 资料索引.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690941038,
       "mtime": 1795690941038
     },
@@ -34350,6 +34350,7 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Chapter 6/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "ch6-annotated-p16.png",
         "ch6-annotated-p15.png",
@@ -34369,7 +34370,6 @@
         "ch6-annotated-p01.png",
         "AMA515A Chapter 6 Scanned Notes.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690941090,
       "mtime": 1795690941090
     },
@@ -34490,13 +34490,13 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Tutorials/Tutorial 5": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "附件",
         "03 - Tutorial 5 题目（英文原文与折叠译文）.md",
         "02 - Tutorial 5 答案（原页）.md",
         "01 - Tutorial 5 题目（原页）.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690941507,
       "mtime": 1795690941507
     },
@@ -34521,6 +34521,7 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Tutorials/Tutorial 5/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "tutorial5-questions-p02.png",
         "tutorial5-questions-p01.png",
@@ -34530,7 +34531,6 @@
         "ex5.pdf",
         "ans5.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690941714,
       "mtime": 1795690941714
     },
@@ -34609,6 +34609,7 @@
     "AMA515A Forecasting and Applied Time Series Analysis/Chapter 5/附件": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "tsf5_ama515A.pdf",
         "ch5-print-p09.png",
@@ -34641,7 +34642,6 @@
         "Chapter 5 Notes.pdf",
         "AMA515A Chapter 5 Scanned Notes.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1795690941936,
       "mtime": 1795690941936
     },

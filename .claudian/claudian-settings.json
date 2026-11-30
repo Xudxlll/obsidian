@@ -625,8 +625,8 @@
   },
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
-    "providerId": "antigravity",
-    "model": "antigravity/gemini-4-hydrogen"
+    "providerId": "codex",
+    "model": "openai-codex/gpt-6.1-terra"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
@@ -635,7 +635,7 @@
   },
   "savedProviderEffort": {
     "claude": "high",
-    "codex": "high"
+    "codex": "low"
   },
   "savedProviderServiceTier": {
     "codex": "default"
