@@ -635,7 +635,7 @@
   },
   "savedProviderEffort": {
     "claude": "high",
-    "codex": "low"
+    "codex": "high"
   },
   "savedProviderServiceTier": {
     "codex": "default"

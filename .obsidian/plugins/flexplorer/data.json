@@ -33640,8 +33640,10 @@
     "AMA572 Fixed-Income and Credit Risk/期末复习": {
       "isPinned": false,
       "isHidden": false,
-      "sortOrder": "custom",
+      "sortOrder": "byNameAsc",
       "customOrder": [
+        "03 - 2026期末试卷（答案与课堂截图）.md",
+        "02 - 2025期末试卷（答案与课堂截图）.md",
         "附件",
         "01 - 往年期末题课堂批注（按题型）.md",
         "00 - 期末复习 资料索引.md"
@@ -33653,19 +33655,20 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795690933322,
-      "mtime": 1795693692750
+      "mtime": 1796184854041
     },
     "AMA572 Fixed-Income and Credit Risk/期末复习/01 - 往年期末题课堂批注（按题型）.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795690933349,
-      "mtime": 1795693692756
+      "mtime": 1796184699611
     },
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件": {
       "isPinned": false,
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "两年期末真题与课堂截图",
         "课堂截图"
       ],
       "ctime": 1795690933364,
@@ -34836,6 +34839,293 @@
       "isHidden": false,
       "ctime": 1795693692719,
       "mtime": 1795693692719
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图": {
+      "isPinned": false,
+      "isHidden": false,
+      "customOrder": [
+        "300_2026_Q6_二阶矩特殊情形三与方差.png",
+        "299_2026_Q6_二阶矩特殊情形一二.png",
+        "298_2026_Q6_积分与初值.png",
+        "297_2026_Q6_常数变易积分.png",
+        "296_2026_Q6_二阶矩常数变易.png",
+        "295_2026_Q6_二阶矩微分方程.png",
+        "294_2026_Q6_二阶矩Ito展开.png",
+        "293_2026_Q6_乘法噪声与CIR系数对照.png",
+        "292_2026_Q6_乘法噪声均值及二阶矩.png",
+        "291_2026_Q5_方差积分与闭式.png",
+        "290_2026_Q5_方差中心化与Ito公式.png",
+        "289_2026_Q5_均值结果.png",
+        "288_2026_Q5_均值常数变易.png",
+        "287_2026_Q5_均值微分方程.png",
+        "286_2026_Q5_显式解及积分化简.png",
+        "285_2026_Q5_积分因子推导续页.png",
+        "284_2026_Q5_积分因子与参数替换.png",
+        "283_2026_Q5_HullWhite原题.png",
+        "282_2025_答案封面学年与Q1原题.png",
+        "281_2025_Q6_CIR方差结果.png",
+        "280_2025_Q6_CIR方差积分化简.png",
+        "279_2025_Q6_CIR方差常数变易.png",
+        "278_2025_Q6_CIR方差方程与积分.png",
+        "277_2025_Q6_CIR中心化平方与均值.png",
+        "276_2025_Q6_CIR均值及中心化批注.png",
+        "275_2025_Q6_CIR均值批注.png",
+        "274_2025_Q6_CIR均值与中心化.png",
+        "273_2025_Q6_CIR方差原题.png",
+        "272_2025_Q2_盈亏平衡利差.png",
+        "271_2025_Q2_应计付款与保护付款表.png",
+        "270_2025_Q2_定期付款与应计付款表.png",
+        "269_2025_Q2_CDS原题与参数.png",
+        "268_2025_Q1_矩阵指数与近似值.png",
+        "267_2025_Q1_生成矩阵计算.png",
+        "266_2025_Q1_经验矩阵与停留时间.png",
+        "265_2025_Q1_原题与学年标识.png",
+        "25-26期末试卷.pdf",
+        "24-25期末试卷.pdf"
+      ],
+      "sortOrder": "custom",
+      "ctime": 1796184561232,
+      "mtime": 1796184561232
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/24-25期末试卷.pdf": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796184561463,
+      "mtime": 1796184561463
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/25-26期末试卷.pdf": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796184561489,
+      "mtime": 1796184561489
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/02 - 2025期末试卷（答案与课堂截图）.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796184562494,
+      "mtime": 1796185267642
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/03 - 2026期末试卷（答案与课堂截图）.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796184562519,
+      "mtime": 1796185267634
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/265_2025_Q1_原题与学年标识.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185265962,
+      "mtime": 1796185265962
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/266_2025_Q1_经验矩阵与停留时间.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185265993,
+      "mtime": 1796185265993
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/267_2025_Q1_生成矩阵计算.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266038,
+      "mtime": 1796185266038
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/268_2025_Q1_矩阵指数与近似值.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266052,
+      "mtime": 1796185266052
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/269_2025_Q2_CDS原题与参数.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266065,
+      "mtime": 1796185266065
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/270_2025_Q2_定期付款与应计付款表.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266097,
+      "mtime": 1796185266097
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/271_2025_Q2_应计付款与保护付款表.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266117,
+      "mtime": 1796185266117
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/272_2025_Q2_盈亏平衡利差.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266156,
+      "mtime": 1796185266156
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/273_2025_Q6_CIR方差原题.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266173,
+      "mtime": 1796185266173
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/274_2025_Q6_CIR均值与中心化.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266420,
+      "mtime": 1796185266420
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/275_2025_Q6_CIR均值批注.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266450,
+      "mtime": 1796185266450
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/276_2025_Q6_CIR均值及中心化批注.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266501,
+      "mtime": 1796185266501
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/277_2025_Q6_CIR中心化平方与均值.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266522,
+      "mtime": 1796185266522
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/278_2025_Q6_CIR方差方程与积分.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266561,
+      "mtime": 1796185266561
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/279_2025_Q6_CIR方差常数变易.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266577,
+      "mtime": 1796185266577
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/280_2025_Q6_CIR方差积分化简.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266689,
+      "mtime": 1796185266689
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/281_2025_Q6_CIR方差结果.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266712,
+      "mtime": 1796185266712
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/282_2025_答案封面学年与Q1原题.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266756,
+      "mtime": 1796185266756
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/283_2026_Q5_HullWhite原题.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266773,
+      "mtime": 1796185266773
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/284_2026_Q5_积分因子与参数替换.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266869,
+      "mtime": 1796185266869
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/285_2026_Q5_积分因子推导续页.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266891,
+      "mtime": 1796185266891
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/286_2026_Q5_显式解及积分化简.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266931,
+      "mtime": 1796185266931
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/287_2026_Q5_均值微分方程.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185266950,
+      "mtime": 1796185266950
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/288_2026_Q5_均值常数变易.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267074,
+      "mtime": 1796185267074
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/289_2026_Q5_均值结果.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267131,
+      "mtime": 1796185267131
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/290_2026_Q5_方差中心化与Ito公式.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267195,
+      "mtime": 1796185267195
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/291_2026_Q5_方差积分与闭式.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267212,
+      "mtime": 1796185267212
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/292_2026_Q6_乘法噪声均值及二阶矩.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267299,
+      "mtime": 1796185267299
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/293_2026_Q6_乘法噪声与CIR系数对照.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267313,
+      "mtime": 1796185267313
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/294_2026_Q6_二阶矩Ito展开.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267328,
+      "mtime": 1796185267328
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/295_2026_Q6_二阶矩微分方程.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267380,
+      "mtime": 1796185267380
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/296_2026_Q6_二阶矩常数变易.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267396,
+      "mtime": 1796185267396
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/297_2026_Q6_常数变易积分.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267518,
+      "mtime": 1796185267518
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/298_2026_Q6_积分与初值.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267539,
+      "mtime": 1796185267539
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/299_2026_Q6_二阶矩特殊情形一二.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267585,
+      "mtime": 1796185267585
+    },
+    "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图/300_2026_Q6_二阶矩特殊情形三与方差.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796185267603,
+      "mtime": 1796185267603
     }
   },
   "showHidden": false,
