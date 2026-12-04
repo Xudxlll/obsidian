@@ -26,3 +26,9 @@ cssclasses:
 
 - [完整参考解答](<../Assignments/02 - Assignment 1 完整参考解答.md>)：5 道题的推导、计算表与条件说明；这是独立参考解答，不是教师原答案。
 
+
+
+## Tutorial 5 和 6
+
+- [[03 - Tutorial 5 题目（英文原文与折叠译文）|Tutorial 5 双语题目]]、[[01 - Tutorial 5 题目（原页）|题目原页]]、[[02 - Tutorial 5 答案（原页）|Tutorial 5 答案]]。
+- [[01 - Chapter 6 讲义、Exercise 6 与答案（带批注原页）#PDF p.11|Exercise 6 题目]]和[[01 - Chapter 6 讲义、Exercise 6 与答案（带批注原页）#PDF p.13|答案]]包含在 Chapter 6 扫描件中。

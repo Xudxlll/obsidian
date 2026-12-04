@@ -18451,7 +18451,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1792932725745,
-      "mtime": 1792932725745
+      "mtime": 1796357386307
     },
     "AMA515A Forecasting and Applied Time Series Analysis/Tutorials/Tutorial 1": {
       "isPinned": false,
@@ -21407,6 +21407,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "最后一节课录音11.24-FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source.srt",
         "week9-FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source.srt",
         "week10-FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source (1).srt",
         "week8 FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source.srt",
@@ -21471,7 +21472,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793870181833,
-      "mtime": 1793870600373
+      "mtime": 1796357386313
     },
     "AMA515A Forecasting and Applied Time Series Analysis/Chapter 4/05 - Chapter 4 字幕核对与课堂重点.md": {
       "isPinned": false,
@@ -21497,7 +21498,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793870386704,
-      "mtime": 1793870386705
+      "mtime": 1796357386293
     },
     "AMA515A Forecasting and Applied Time Series Analysis/Chapter 1/04 - Chapter 1 字幕重点与考核提醒.md": {
       "isPinned": false,
@@ -35156,6 +35157,12 @@
       "isHidden": false,
       "ctime": 1796190041820,
       "mtime": 1796190041820
+    },
+    "AMA515A Forecasting and Applied Time Series Analysis/字幕课堂整理/附件/最后一节课录音11.24-FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source.srt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796357386322,
+      "mtime": 1796357386322
     }
   },
   "showHidden": false,

@@ -6,7 +6,7 @@ status: 字幕归纳，待讲义交叉核对
 
 # Chapter 5：ARMA 预测与预测区间（Week 8）
 
-本笔记覆盖已逐段核对的 Week 8 字幕；时间是[字幕文件](<../字幕课堂整理/附件/week8 FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source.srt>)内的时间码。项目中暂未发现 Chapter 5 原讲义，以下依据老师口述和数学上下文整理，**并非讲义原文或最终考纲**。
+本笔记覆盖已逐段核对的 Week 8 字幕；时间是[字幕文件](<../字幕课堂整理/附件/week8 FORECASTING AND APPLIED TIME SERIES ANALYSIS - Zoom-source.srt>)内的时间码。整理 Week 8 时尚未取得原讲义，现已补入 [[01 - Chapter 5 讲义（原页）|Chapter 5 讲义]]；以下依据当时老师口述和数学上下文整理，**并非讲义原文或最终考纲**。
 
 ## 老师明确提到的考试关联
 
