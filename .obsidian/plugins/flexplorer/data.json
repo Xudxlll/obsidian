@@ -34845,11 +34845,11 @@
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件/两年期末真题与课堂截图": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "25-26期末试卷.pdf",
         "24-25期末试卷.pdf"
       ],
-      "sortOrder": "custom",
       "ctime": 1796184561232,
       "mtime": 1796184561232
     },
@@ -34880,17 +34880,18 @@
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件/课堂截图_最后一节课": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "2026",
         "2025"
       ],
-      "sortOrder": "custom",
       "ctime": 1796190041453,
       "mtime": 1796190041453
     },
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件/课堂截图_最后一节课/2025": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "275_2025_Q6_CIR均值批注.png",
         "282_2025_答案封面学年与Q1原题.png",
@@ -34911,13 +34912,13 @@
         "266_2025_Q1_经验矩阵与停留时间.png",
         "265_2025_Q1_原题与学年标识.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1796190041482,
       "mtime": 1796190041482
     },
     "AMA572 Fixed-Income and Credit Risk/期末复习/附件/课堂截图_最后一节课/2026": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "300_2026_Q6_二阶矩特殊情形三与方差.png",
         "299_2026_Q6_二阶矩特殊情形一二.png",
@@ -34938,7 +34939,6 @@
         "284_2026_Q5_积分因子与参数替换.png",
         "283_2026_Q5_HullWhite原题.png"
       ],
-      "sortOrder": "custom",
       "ctime": 1796190041493,
       "mtime": 1796190041493
     },
