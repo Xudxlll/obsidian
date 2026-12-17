@@ -603,7 +603,7 @@
               ]
             }
           ],
-          "refreshedAt": 1795692101813
+          "refreshedAt": 1797387792930
         }
       }
     },
@@ -625,8 +625,8 @@
   },
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
-    "providerId": "codex",
-    "model": "openai-codex/gpt-6.1-terra"
+    "providerId": "claude",
+    "model": "sonnet"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
@@ -643,7 +643,7 @@
   "savedProviderPermissionMode": {
     "claude": "yolo",
     "codex": "yolo",
-    "antigravity": "normal"
+    "antigravity": "yolo"
   },
   "pendingProviderSessionInvalidations": {},
   "enableAutoScroll": false,
