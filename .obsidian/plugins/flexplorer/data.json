@@ -7630,7 +7630,7 @@
     "曲面观策项目学习与面试": {
       "isPinned": false,
       "isHidden": false,
-      "sortOrder": "custom",
+      "sortOrder": "byNameAsc",
       "customOrder": [
         "00-项目知识地图.canvas",
         "00-开始学习.md",
@@ -7926,7 +7926,7 @@
     "曲面观策项目学习与面试/01-项目与数据/数据分区目录": {
       "isPinned": false,
       "isHidden": false,
-      "sortOrder": "custom",
+      "sortOrder": "byNameAsc",
       "customOrder": [
         "备份与系统文件目录.md",
         "zn-原始分区逐文件目录.md",
