@@ -7,12 +7,14 @@
   "enableAutoTitleGeneration": true,
   "titleGenerationLocale": "",
   "titleGenerationModel": "",
+  "showTabTitlesByDefault": true,
+  "chatFontScale": 100,
+  "colorBlindFriendlyColors": false,
   "excludedTags": [],
   "mediaFolder": "",
   "systemPrompt": "",
   "sharedEnvironmentVariables": "",
   "envSnippets": [],
-  "customContextLimits": {},
   "keyboardNavigation": {
     "scrollUpKey": "w",
     "scrollDownKey": "s",
@@ -51,7 +53,6 @@
         "opus",
         "fable"
       ],
-      "sessionEnvironmentHash": "",
       "selectedModels": [
         {
           "value": "opus",
@@ -97,7 +98,6 @@
     "codex": {
       "enabled": true,
       "safeMode": "workspace-write",
-      "cliPath": "",
       "cliPathsByHost": {
         "device-0098d575bf712d261c320766ddd5bd29ba1d08dd752ed8eca6ad27262ab349b2": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
       },
@@ -112,13 +112,11 @@
         "gpt-5.6-terra",
         "gpt-5.6-luna"
       ],
-      "enableUltraEffort": false,
       "responseStyle": "pragmatic",
       "responseVerbosity": "default",
       "reasoningSummary": "auto",
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:bf73568e9029c8f356aaa7d829592c926f4e2470052ca434e50ee0e0fa48aa9a",
-      "sessionEnvironmentHash": "runtime-input:v1:cf4a613a63a895356fbc95544817979656506c93b9fb3fe1c76833522e1c19fc",
+      "environmentHash": "runtime-input:v1:8726eeb728d142028d5b026c5572d48d359f840dcf82716676ee797f1dd3944a",
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
       "selectedModels": [
@@ -344,96 +342,6 @@
           "isDefault": false
         },
         {
-          "model": "gpt-5.6-sol",
-          "displayName": "GPT-5.6 Sol",
-          "description": "Legacy model for coding and everyday work.",
-          "supportedReasoningEfforts": [
-            {
-              "value": "low",
-              "description": "Fast responses with lighter reasoning"
-            },
-            {
-              "value": "medium",
-              "description": "Balances speed and reasoning depth for everyday tasks"
-            },
-            {
-              "value": "high",
-              "description": "Greater reasoning depth for complex problems"
-            },
-            {
-              "value": "xhigh",
-              "description": "Extra high reasoning depth for complex problems"
-            },
-            {
-              "value": "max",
-              "description": "Maximum reasoning depth for the hardest problems"
-            },
-            {
-              "value": "ultra",
-              "description": "Maximum reasoning with automatic task delegation"
-            }
-          ],
-          "defaultReasoningEffort": "low",
-          "serviceTiers": [
-            {
-              "id": "priority",
-              "name": "Fast",
-              "description": "1.5x speed, increased usage"
-            }
-          ],
-          "defaultServiceTier": null,
-          "inputModalities": [
-            "text",
-            "image"
-          ],
-          "isDefault": false
-        },
-        {
-          "model": "gpt-5.6-terra",
-          "displayName": "GPT-5.6 Terra",
-          "description": "Legacy balanced model for agentic coding.",
-          "supportedReasoningEfforts": [
-            {
-              "value": "low",
-              "description": "Fast responses with lighter reasoning"
-            },
-            {
-              "value": "medium",
-              "description": "Balances speed and reasoning depth for everyday tasks"
-            },
-            {
-              "value": "high",
-              "description": "Greater reasoning depth for complex problems"
-            },
-            {
-              "value": "xhigh",
-              "description": "Extra high reasoning depth for complex problems"
-            },
-            {
-              "value": "max",
-              "description": "Maximum reasoning depth for the hardest problems"
-            },
-            {
-              "value": "ultra",
-              "description": "Maximum reasoning with automatic task delegation"
-            }
-          ],
-          "defaultReasoningEffort": "medium",
-          "serviceTiers": [
-            {
-              "id": "priority",
-              "name": "Fast",
-              "description": "1.5x speed, increased usage"
-            }
-          ],
-          "defaultServiceTier": null,
-          "inputModalities": [
-            "text",
-            "image"
-          ],
-          "isDefault": false
-        },
-        {
           "model": "gpt-5.6-luna",
           "displayName": "GPT-5.6 Luna",
           "description": "Legacy fast model for simpler tasks.",
@@ -493,22 +401,18 @@
     "pi": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
       "environmentVariables": "",
       "modelAliases": {},
       "preferredThinkingByModel": {},
-      "sessionEnvironmentHash": "",
       "visibleModels": [],
       "selectedModels": []
     },
     "grok": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "sessionEnvironmentHash": "",
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -519,29 +423,27 @@
       "selectedModelsByHost": {}
     },
     "antigravity": {
-      "cliPath": "",
       "cliPathsByHost": {
         "device-0098d575bf712d261c320766ddd5bd29ba1d08dd752ed8eca6ad27262ab349b2": "/Users/xuji/.local/bin/agy"
       },
       "enabled": true,
-      "environmentHash": "runtime-input:v1:7e5f369db743a382467611990fea23c90f7b9f89c97bc8e8e27ac7f32252c159",
+      "environmentHash": "runtime-input:v1:866b093a099c703fba5ea4e942eb48767526245d2f95da7aa0f47435b5c05f20",
       "environmentVariables": "",
+      "installationMethodsByHost": {},
       "modelAliases": {},
-      "preferredReasoningByModel": {
-        "gemini-4-hydrogen": "high"
-      },
-      "sessionStoreHash": "runtime-input:v1:bc6e496abe3100329385eeffca25d7821898f06425dfc325fc4b7a7e1fd70079",
+      "preferredReasoningByModel": {},
       "visibleModels": [
-        "gemini-4-hydrogen",
         "gemini-4-neon",
-        "claude-sonnet-5-5"
+        "claude-sonnet-5-5",
+        "gemini-helium"
       ],
+      "wslDistroOverridesByHost": {},
       "selectedModelsByHost": {
         "device-0098d575bf712d261c320766ddd5bd29ba1d08dd752ed8eca6ad27262ab349b2": {
           "defaultModelId": "gemini-4-neon",
           "models": [
             {
-              "displayName": "Gemini 4 Neon",
+              "displayName": "Gemini Neon",
               "rawId": "gemini-4-neon",
               "reasoningEfforts": [
                 {
@@ -563,8 +465,8 @@
               ]
             },
             {
-              "displayName": "Gemini 4 Hydrogen",
-              "rawId": "gemini-4-hydrogen",
+              "displayName": "Gemini Helium",
+              "rawId": "gemini-helium",
               "reasoningEfforts": [
                 {
                   "label": "Low",
@@ -603,7 +505,7 @@
               ]
             }
           ],
-          "refreshedAt": 1797387792930
+          "refreshedAt": 1798546796925
         }
       }
     },
@@ -625,8 +527,8 @@
   },
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
-    "providerId": "claude",
-    "model": "sonnet"
+    "providerId": "antigravity",
+    "model": "antigravity/gemini-helium"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
@@ -645,22 +547,25 @@
     "codex": "yolo",
     "antigravity": "yolo"
   },
-  "pendingProviderSessionInvalidations": {},
-  "enableAutoScroll": false,
-  "showMessageTimestamps": false,
+  "autoScrollMode": "off",
+  "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": false,
+  "enableWidgets": true,
   "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
   "chatViewPlacement": "right-sidebar",
   "enableZenMode": false,
   "zenModePosition": null,
+  "zenModeHistoryHeight": null,
   "enableDualPane": false,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
+  "allowPluginAPIActions": false,
   "skillsSynced": false,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
   "sessionAutoArchiveAfter": "off",
+  "sessionAutoArchiveProjectSessions": false,
   "pinnedLinkedContentPaths": [],
   "hiddenCommands": [],
   "thinkingBudget": "medium",

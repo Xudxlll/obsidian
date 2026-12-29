@@ -4590,6 +4590,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "2026-12-29-三招让AI 提速 60%，降本40%！SpaceX土豆姐自用开源技能，全Agents通用效率直接起飞！.md",
         "2026-07-07-激活函数迭代史：SwiGLU 到底强在哪？居然连作者自己都说不清？.md",
         "2026-07-07-机器学习因果推断之机器学习——5.2特征工程（过滤法、嵌入法、包装法）.md",
         "2026-07-07-机器学习因果推断之机器学习——5.1特征工程（探索性数据分析、数据预处理）.md",
@@ -10049,7 +10050,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1792840899590,
-      "mtime": 1793171593413
+      "mtime": 1798528104372
     },
     "求职投递/还未投递.md": {
       "isPinned": false,
@@ -35198,6 +35199,12 @@
       "isHidden": false,
       "ctime": 1797950545819,
       "mtime": 1797950553766
+    },
+    "Clippings/Bilibili/2026-12-29-三招让AI 提速 60%，降本40%！SpaceX土豆姐自用开源技能，全Agents通用效率直接起飞！.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1798546509092,
+      "mtime": 1798546509092
     }
   },
   "showHidden": false,
